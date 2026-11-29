@@ -1,7 +1,7 @@
 # Synced from realtime-interview-copilot release CI via scripts/sync-distribution.js
 cask "realtime-interview-copilot" do
-  version "0.24.2"
-  sha256 "b8d7f98f009b51ae6b57145915e473a1b3f572a8a5cdf29e4b3506be14799f66"
+  version "0.24.3"
+  sha256 "4fec1602c2f2e12ba7e46fa99a74564cec1c9863fe307bbfe7f661449a48736b"
 
   url "https://github.com/innovatorved/realtime-interview-copilot/releases/download/v#{version}/Realtime.Interview.Copilot.Beta-#{version}-mac-arm64.dmg"
   name "Meeting Copilot"
@@ -18,9 +18,9 @@ cask "realtime-interview-copilot" do
 
   app "Meeting Copilot.app"
 
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Meeting Copilot.app"]
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Meeting Copilot.app"]
   end
 
   uninstall quit: "com.realtime.interview.copilot.beta"
