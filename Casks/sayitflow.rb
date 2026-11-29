@@ -1,7 +1,7 @@
 # Synced from sayItflow release CI via scripts/sync-cask.js
 cask "sayitflow" do
-  version "1.7.2"
-  sha256 "5022814e7393b97798345963be629b48315e62e66fc03b963e0d71e9eeb3d48a"
+  version "1.7.3"
+  sha256 "ab29c129561540a2f477893ea654253ebfd352c15c8de7f7d823e4784526e2f5"
 
   url "https://github.com/innovatorved/sayItflow/releases/download/v#{version}/SayItFlow.dmg"
   name "SayItFlow"
@@ -18,9 +18,9 @@ cask "sayitflow" do
 
   app "SayItFlow.app"
 
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args: ["-dr", "com.apple.quarantine", "{{appdir}}/SayItFlow.app"]
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/SayItFlow.app"]
   end
 
   uninstall quit: "com.innovatorved.sayitflow"
