@@ -1,8 +1,8 @@
 class Dev < Formula
   desc "On-device Apple FoundationModels CLI and OpenAI-compatible server"
   homepage "https://github.com/innovatorved/sayitdev"
-  url "https://github.com/innovatorved/sayitdev/releases/download/v1.2.0/dev-1.2.0-arm64-macos.tar.gz"
-  sha256 "4d0558f56d66cd1ada4303f7b3b0d80d2933a36916bddc75113525a31c4c8c1d"
+  url "https://github.com/innovatorved/sayitdev/releases/download/v1.3.0/dev-1.3.0-arm64-macos.tar.gz"
+  sha256 "a5a2a35e0bdc5dcd4b90eac729ece7f0fa8cdcebdd3a4af2d0e4aeedc032df57"
   license "MIT"
 
   depends_on arch: :arm64
