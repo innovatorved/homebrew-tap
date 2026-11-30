@@ -18,9 +18,9 @@ cask "realtime-interview-copilot" do
 
   app "Meeting Copilot.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Meeting Copilot.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Meeting Copilot.app"]
   end
 
   uninstall quit: "com.realtime.interview.copilot.beta"
