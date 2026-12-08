@@ -18,9 +18,9 @@ cask "sayitflow" do
 
   app "SayItFlow.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/SayItFlow.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/SayItFlow.app"]
   end
 
   uninstall quit: "com.innovatorved.sayitflow"
