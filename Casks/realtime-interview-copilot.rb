@@ -1,7 +1,7 @@
 # Synced from realtime-interview-copilot release CI via scripts/sync-distribution.js
 cask "realtime-interview-copilot" do
-  version "0.28.0"
-  sha256 "80b4f8a175da6ed2580ded68e71049b9527364bf3c22d07a545a20e9eba83d31"
+  version "0.28.1"
+  sha256 "c69452c5f3ebe2a1cf2a6b7c6e0c11b1f5bc598812a875c34533837d9981dff4"
 
   url "https://github.com/innovatorved/realtime-interview-copilot/releases/download/v#{version}/Realtime.Interview.Copilot.Beta-#{version}-mac-arm64.dmg"
   name "Meeting Copilot"
